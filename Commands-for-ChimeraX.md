@@ -7,4 +7,4 @@
 
 `split #7 chains`
 
-`combine #1,2 modelId 8`
+`combine #1,3,5,2,4,6 modelId 7 name fit_8smk`
