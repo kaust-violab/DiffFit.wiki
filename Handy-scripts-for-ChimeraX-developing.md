@@ -13,3 +13,22 @@ session.tools.list()
 session.models.list()
 
 ```
+
+
+### Simulate a volume and zero the densities
+
+```python 
+from chimerax.map import Volume
+vol = session.models.list(type = Volume)[0]
+
+from chimerax.atomic import Structure
+mol = session.models.list(type = Structure)[0]
+
+res = 4.0
+
+from chimerax.map.molmap import molecule_map
+mol_vol = molecule_map(session, mol.atoms, res, grid_spacing=vol.data_origin_and_step()[1][0] / 3)
+
+from chimerax.difffit.parse_log import zero_cluster_density
+work_vol = zero_cluster_density(session, mol_vol, None, vol, 0)
+```
