@@ -8,6 +8,7 @@ dfit #1 in #2
 fit #1 in #2
 open 6AR6
 rmsd #1 to #3
+save dfit_top_1_0-6ar6.cif models #1
 ```
 
 ### For `dfit disk`
