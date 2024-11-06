@@ -19,3 +19,11 @@ dfit disk strDir D:\GIT\DiffFit\case_study_data\8SMK_composite\transformed\subun
 dfit disk strDir DiffFit-main\dev_data\input\domain_fit_demo_3domains\subunits_cif simDir DiffFit-main\dev_data\input\domain_fit_demo_3domains\subunits_mrc inMap DiffFit-main\dev_data\input\domain_fit_demo_3domains\density2.mrc level 2.0
 
 ```
+
+
+### For `dfit change_path`
+
+```
+dfit change_path vol res_dir old_path new_path
+dfit change_path mol res_dir old_path new_path
+```
