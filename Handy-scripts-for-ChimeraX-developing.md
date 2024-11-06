@@ -1,3 +1,13 @@
+
+### Get DiffFit
+
+```python
+from chimerax.core import tools
+from chimerax.difffit.tool import DiffFitTool
+df = tools.get_singleton(session, DiffFitTool, 'DiffFit', create=True)
+```
+
+
 ```python
 from chimerax.map.volume import volume_list
 v = volume_list(session)[0]
