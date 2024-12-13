@@ -24,6 +24,7 @@ dfit disk strDir DiffFit-main\dev_data\input\domain_fit_demo_3domains\subunits_c
 ### For `dfit change_path`
 
 ```
+dfit path show res_dir 
 dfit path vol res_dir old_path new_path
 dfit path mol res_dir old_path new_path
 ```
