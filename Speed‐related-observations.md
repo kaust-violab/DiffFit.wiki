@@ -1,3 +1,8 @@
+### Activate env 
+```
+D:\GIT\DiffFit\.venv\Scripts\activate
+```
+
 ### Adding 3 conv layers doesn't take too much time. 
 
 2 more seconds in a 22-sec run
