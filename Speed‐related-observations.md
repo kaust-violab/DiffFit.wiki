@@ -3,6 +3,19 @@
 D:\GIT\DiffFit\.venv\Scripts\activate
 ```
 
+### float 32 best speed: 15-sec 
+```
+(.venv) C:\Users\luod>python D:\GIT\DiffFit\src\DiffAtomComp.py --target_vol D:\GIT\DiffFitStar\demo\5wvi\6693_seg\emd_6693_region_4208.mrc  --target_surface_threshold 0.3  --structures_dir D:\GIT\DiffFitStar\demo\5wvi\AF_input --out_dir D:\GIT\DiffFitStar\demo\5wvi\DF_torch_profile --out_dir_exist_ok True --N_shifts 10 --device cuda --conv_loops=0 --conv_kernel_sizes="" --conv_weights="" --n_iters 101
+Time elapsed:  0:00:15.386778
+
+(.venv) C:\Users\luod>python D:\GIT\DiffFit\src\DiffAtomComp.py --target_vol D:\GIT\DiffFitStar\demo\5wvi\6693_seg\emd_6693_region_4208.mrc  --target_surface_threshold 0.3  --structures_dir D:\GIT\DiffFitStar\demo\5wvi\AF_input --out_dir D:\GIT\DiffFitStar\demo\5wvi\DF_torch_profile --out_dir_exist_ok True --N_shifts 10 --device cuda --conv_loops=0 --conv_kernel_sizes="" --conv_weights="" --n_iters 101
+Time elapsed:  0:00:14.811981
+
+(.venv) C:\Users\luod>python D:\GIT\DiffFit\src\DiffAtomComp.py --target_vol D:\GIT\DiffFitStar\demo\5wvi\6693_seg\emd_6693_region_4208.mrc  --target_surface_threshold 0.3  --structures_dir D:\GIT\DiffFitStar\demo\5wvi\AF_input --out_dir D:\GIT\DiffFitStar\demo\5wvi\DF_torch_profile --out_dir_exist_ok True --N_shifts 10 --device cuda --conv_loops=0 --conv_kernel_sizes="" --conv_weights="" --n_iters 101
+Time elapsed:  0:00:14.711581
+```
+
+
 ### Adding 3 conv layers doesn't take too much time. 
 
 2 more seconds in a 22-sec run
